@@ -1,0 +1,19 @@
+# Unity auto-generated
+Library/
+Logs/
+Temp/
+obj/
+Build/
+Builds/
+
+# IDEs
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.VC.db
+
+# OS
+Thumbs.db
+.DS_Store
